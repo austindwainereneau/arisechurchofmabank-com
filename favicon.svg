@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Arise Church of Mabank">
+  <rect width="64" height="64" rx="16" fill="#2C3E2D"/>
+  <g fill="#D99B26">
+    <ellipse cx="32" cy="14" rx="5.2" ry="9"/>
+    <ellipse cx="32" cy="50" rx="5.2" ry="9"/>
+    <ellipse cx="14" cy="32" rx="9" ry="5.2"/>
+    <ellipse cx="50" cy="32" rx="9" ry="5.2"/>
+    <ellipse cx="19.5" cy="19.5" rx="5" ry="8.4" transform="rotate(-45 19.5 19.5)"/>
+    <ellipse cx="44.5" cy="19.5" rx="5" ry="8.4" transform="rotate(45 44.5 19.5)"/>
+    <ellipse cx="19.5" cy="44.5" rx="5" ry="8.4" transform="rotate(45 19.5 44.5)"/>
+    <ellipse cx="44.5" cy="44.5" rx="5" ry="8.4" transform="rotate(-45 44.5 44.5)"/>
+  </g>
+  <circle cx="32" cy="32" r="11.5" fill="#B87A14"/>
+  <circle cx="32" cy="32" r="8.2" fill="#FCF9F2"/>
+  <path d="M32 25.2v13.6M27.4 30.2h9.2" stroke="#2C3E2D" stroke-width="2.1" stroke-linecap="round"/>
+</svg>
