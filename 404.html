@@ -58,8 +58,8 @@
         "slogan": "Arise, Shine, Share! Everyone Welcome!"
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-D9bnnfIj.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-C_dNE9WX.css">
+    <script type="module" crossorigin src="/assets/index-BmI3tdO5.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CcRrxKGx.css">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -77,15 +77,17 @@
         <nav class="desktop-nav" aria-label="Primary">
           <a href="#visit">Plan Your Visit</a>
           <a href="#gatherings">Gatherings</a>
+          <a href="#devotional">Devotional</a>
           <a href="#ministries">Ministries</a>
           <a href="#story">Our Story &amp; Vision</a>
-          <a href="#give">Give</a>
+          <a href="#tithe">Tithe</a>
           <a href="#contact">Contact</a>
         </nav>
 
         <div class="header-actions">
           <a class="header-call" href="tel:+19032862270">Call</a>
-          <a class="btn btn-gold header-cta" href="#visit">Plan Your Visit</a>
+          <button class="btn btn-gold header-tithe" type="button" data-open-tithe>TITHE</button>
+          <a class="btn btn-outline header-cta" href="#visit">Plan Your Visit</a>
           <button
             class="menu-toggle"
             type="button"
@@ -103,10 +105,12 @@
       <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
         <a href="#visit">Plan Your Visit</a>
         <a href="#gatherings">Gatherings</a>
+        <a href="#devotional">Devotional</a>
         <a href="#ministries">Ministries</a>
         <a href="#story">Our Story &amp; Vision</a>
-        <a href="#give">Give</a>
+        <a href="#tithe">Tithe</a>
         <a href="#contact">Contact</a>
+        <button class="mobile-nav-tithe" type="button" data-open-tithe>TITHE</button>
         <a class="mobile-nav-call" href="tel:+19032862270">Call (903) 286-2270</a>
       </nav>
     </header>
@@ -117,13 +121,8 @@
           <div class="hero-copy">
             <p class="eyebrow">Mabank · Cedar Creek Lake · Henderson County</p>
             <h1 id="hero-title">
-              Arise, Shine,
-              <span class="hero-scripture">for your light has come - Isaiah 60:1</span>
+              Arise, Shine, for your light has come, and the glory of the Lord shines over you - Isaiah 60:1
             </h1>
-            <blockquote class="verse">
-              <p>“Arise, shine, for your light has come, and the glory of the Lord shines over you.”</p>
-              <footer>Isaiah 60:1</footer>
-            </blockquote>
             <p class="hero-lead">
               A “come as you are” church standing upon love, forgiveness, mercy, and grace.
             </p>
@@ -146,9 +145,31 @@
                 rel="noopener noreferrer"
                 >Get Directions</a
               >
+              <button class="btn btn-tithe" type="button" data-open-tithe>TITHE</button>
               <a class="btn btn-outline" href="#visit">Plan Your Visit</a>
             </div>
             <a class="hero-phone" href="tel:+19032862270">Tap to call (903) 286-2270</a>
+
+            <form class="subscribe-form subscribe-form-top" id="top-subscribe-form" novalidate>
+              <div class="subscribe-copy">
+                <p class="subscribe-kicker">Stay connected</p>
+                <p class="subscribe-title">Weekly devotionals, updates, news, and sermons</p>
+              </div>
+              <div class="subscribe-row">
+                <label class="sr-only" for="top-subscribe-email">Email address</label>
+                <input
+                  id="top-subscribe-email"
+                  type="email"
+                  name="email"
+                  autocomplete="email"
+                  inputmode="email"
+                  placeholder="Your email"
+                  required
+                />
+                <button class="btn btn-gold" type="submit">Subscribe</button>
+              </div>
+              <p class="form-status" id="top-subscribe-status" role="status" aria-live="polite"></p>
+            </form>
           </div>
 
           <figure class="hero-photo">
@@ -237,10 +258,10 @@
           </div>
           <aside class="note-card">
             <p class="note-kicker">A note from the church</p>
-            <h3>Our church is growing, our hearts are full, and our A/C is working overtime.</h3>
+            <h3>Our church is growing, and our hearts are full.</h3>
             <p>
-              Please help keep the cool air inside by minimizing entering and exiting before and
-              during service.
+              Come as you are this Sunday. There is a place for you, your family, and anyone you
+              bring with you.
             </p>
             <p>
               If you have questions before you come, call
@@ -341,12 +362,61 @@
               src="/images/arise-warriors.jpg"
               width="1080"
               height="1002"
-              alt="Arise Warriors Men's Bible Study flyer for Sundays at 8:30 AM at Arise Church of Mabank"
+              alt="Arise Warriors Men's Bible Study flyer with a gold cross on the flag behind the kneeling knight"
             />
             <figcaption>
               Arise Warriors meet Sundays at 8:30 AM at the church, before morning worship.
             </figcaption>
           </figure>
+        </div>
+      </section>
+
+      <!--
+        Weekly Devotional
+        Pastor Larry: update the four fields below each week.
+        1. .devotional-week
+        2. .devotional-ref and .devotional-scripture
+        3. .devotional-title
+        4. .devotional-body paragraphs
+      -->
+      <section class="section" id="devotional" aria-labelledby="devotional-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">From Pastor Larry</p>
+            <h2 id="devotional-title">Devotional</h2>
+            <p>A Scripture for the week, and a short reflection to carry with you.</p>
+          </div>
+
+          <article class="devotional-card">
+            <p class="devotional-week">This week · December 21–27, 2026</p>
+            <p class="devotional-badge">Scripture for the Week</p>
+            <blockquote class="devotional-quote">
+              <p class="devotional-scripture">
+                “Arise, shine, for your light has come, and the glory of the Lord shines over you.”
+              </p>
+              <footer class="devotional-ref">Isaiah 60:1</footer>
+            </blockquote>
+            <h3 class="devotional-title">The light has already come</h3>
+            <div class="devotional-body">
+              <p>
+                Isaiah does not tell a tired people to manufacture their own light. He tells them to
+                arise, because the light has already come. The glory of the Lord is not a distant
+                hope waiting on a better week. It is shining over them now.
+              </p>
+              <p>
+                That is the word for Arise Church this week. Some of us come in carrying a heavy
+                load. Some of us are praying for a family member, a job, or a fresh start. Isaiah
+                60:1 meets us right there. We do not have to wait until we feel strong enough. We
+                arise because the Lord has already shone His glory over us.
+              </p>
+              <p>
+                This week, take one small step into that light. Open the Word in the morning. Pray
+                for someone by name. Come worship with the church family on Sunday. Then share what
+                the Lord is doing, because a light that has come is meant to be seen.
+              </p>
+            </div>
+            <p class="devotional-author">Pastor Larry Reneau · Arise Church of Mabank</p>
+          </article>
         </div>
       </section>
 
@@ -490,26 +560,26 @@
         </div>
       </section>
 
-      <section class="section section-tint" id="give" aria-labelledby="give-title">
-        <div class="wrap give-grid">
+      <section class="section section-tint" id="tithe" aria-labelledby="tithe-title">
+        <div class="wrap tithe-grid">
           <div>
-            <p class="eyebrow">How to give</p>
-            <h2 id="give-title">Thank you for your faithful giving.</h2>
+            <p class="eyebrow">Tithe</p>
+            <h2 id="tithe-title">Thank you for your faithful tithe.</h2>
             <p>
-              Offering boxes are located at the church entryways. You can give when you come to
-              worship or Bible study.
+              Offering boxes are located at the church entryways. You can tithe when you come to
+              worship or Bible study, or use the TITHE button to choose Venmo, Cash App, or Zelle.
             </p>
-            <div class="give-cards">
-              <article class="give-card">
+            <div class="hero-actions tithe-actions">
+              <button class="btn btn-gold" type="button" data-open-tithe>TITHE</button>
+            </div>
+            <div class="tithe-cards">
+              <article class="tithe-card">
                 <h3>Offering boxes</h3>
                 <p>Look for the offering boxes at the church entryways when you arrive.</p>
               </article>
-              <article class="give-card">
-                <h3>Cash App</h3>
-                <p>
-                  Church Cash App information is available in person on the welcome table and on the
-                  offering boxes. It is not posted online.
-                </p>
+              <article class="tithe-card">
+                <h3>Online tithe</h3>
+                <p>Tap TITHE to choose Venmo, Cash App, or Zelle. Church handles will be posted here as soon as they are ready.</p>
               </article>
             </div>
           </div>
@@ -518,7 +588,7 @@
               src="/images/announcements.jpg"
               width="1046"
               height="1618"
-              alt="Arise Church of Mabank announcements graphic with giving, contact, and Bible study times"
+              alt="Arise Church of Mabank announcements graphic with offering boxes, contact, and Bible study times"
             />
           </figure>
         </div>
@@ -622,6 +692,33 @@
           </aside>
         </div>
       </section>
+
+      <section class="section subscribe-band" id="subscribe" aria-labelledby="subscribe-title">
+        <div class="wrap">
+          <form class="subscribe-form subscribe-form-bottom" id="bottom-subscribe-form" novalidate>
+            <p class="eyebrow">Weekly email</p>
+            <h2 id="subscribe-title">Subscribe for devotionals, updates, news, and sermons</h2>
+            <p>
+              Enter your email to receive weekly devotionals, church updates, news, and sermons from
+              Arise Church of Mabank.
+            </p>
+            <div class="subscribe-row">
+              <label class="sr-only" for="bottom-subscribe-email">Email address</label>
+              <input
+                id="bottom-subscribe-email"
+                type="email"
+                name="email"
+                autocomplete="email"
+                inputmode="email"
+                placeholder="Your email"
+                required
+              />
+              <button class="btn btn-gold" type="submit">Subscribe</button>
+            </div>
+            <p class="form-status" id="bottom-subscribe-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -674,7 +771,52 @@
         rel="noopener noreferrer"
         >Directions</a
       >
+      <button class="dock-tithe" type="button" data-open-tithe>TITHE</button>
       <a href="#visit">Plan Visit</a>
     </nav>
+
+    <div class="tithe-modal" id="tithe-modal" hidden>
+      <div class="tithe-backdrop" data-close-tithe></div>
+      <div
+        class="tithe-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="tithe-modal-title"
+        tabindex="-1"
+      >
+        <button class="tithe-close" type="button" data-close-tithe aria-label="Close tithe options">
+          ×
+        </button>
+        <p class="eyebrow">Tithe</p>
+        <h2 id="tithe-modal-title">Choose how to tithe</h2>
+        <p class="tithe-dialog-lead">Select Venmo, Cash App, or Zelle.</p>
+        <div class="tithe-options">
+          <article class="tithe-option" data-tithe-method="venmo">
+            <h3>Venmo</h3>
+            <p class="tithe-handle" data-tithe-handle></p>
+            <p class="tithe-note" data-tithe-note>
+              Church handle coming soon — check back shortly or give in person Sunday
+            </p>
+            <a class="btn btn-gold tithe-link" data-tithe-link hidden>Open Venmo</a>
+          </article>
+          <article class="tithe-option" data-tithe-method="cashapp">
+            <h3>Cash App</h3>
+            <p class="tithe-handle" data-tithe-handle></p>
+            <p class="tithe-note" data-tithe-note>
+              Church handle coming soon — check back shortly or give in person Sunday
+            </p>
+            <a class="btn btn-gold tithe-link" data-tithe-link hidden>Open Cash App</a>
+          </article>
+          <article class="tithe-option" data-tithe-method="zelle">
+            <h3>Zelle</h3>
+            <p class="tithe-handle" data-tithe-handle></p>
+            <p class="tithe-note" data-tithe-note>
+              Church handle coming soon — check back shortly or give in person Sunday
+            </p>
+            <a class="btn btn-gold tithe-link" data-tithe-link hidden>Open Zelle</a>
+          </article>
+        </div>
+      </div>
+    </div>
   </body>
 </html>
